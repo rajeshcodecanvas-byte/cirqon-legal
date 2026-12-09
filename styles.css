@@ -24,7 +24,11 @@ html {
 body {
     margin: 0;
     background:
-        radial-gradient(ellipse at top, rgba(39, 217, 255, 0.09), transparent 42%),
+        radial-gradient(
+            ellipse at top,
+            rgba(39, 217, 255, 0.09),
+            transparent 42%
+        ),
         var(--background);
     color: var(--text);
     font-family: Inter, Arial, Helvetica, sans-serif;
@@ -107,7 +111,12 @@ h1 {
 }
 
 .gradient-text {
-    background: linear-gradient(90deg, var(--cyan), #8c9bff, var(--violet));
+    background: linear-gradient(
+        90deg,
+        var(--cyan),
+        #8c9bff,
+        var(--violet)
+    );
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -170,7 +179,11 @@ h1 {
     padding: 26px;
     border: 1px solid var(--border);
     border-radius: 18px;
-    background: linear-gradient(145deg, var(--surface), var(--surface-light));
+    background: linear-gradient(
+        145deg,
+        var(--surface),
+        var(--surface-light)
+    );
     transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
